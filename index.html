@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body bgcolor="#99582a" text="#7b591e">
+    <center>
+    <table width="800" height="800" border="2" cellpadding="20" cellspacing="10" bgcolor="#ffe6a7">
+        <tr>
+            <td>
+                <!-- Form Start -->
+                <form action="#" method="post">
+                    
+                    <!-- Heading -->
+                    <center><h1>STUDENT REGISTRATION FORM</h1></center>
+                    <hr>
+                    
+                    <!-- Personal Details -->
+                    <table width="100%" cellpadding="8">
+                        <!-- First Name -->
+                        <tr>
+                            <td width="30%"><strong>First Name</strong></td>
+                            <td width="70%">
+                                <input type="text" name="firstName" maxlength="30" pattern="[A-Za-z ]+" size="30">
+                                <br><font size="2"><i>(max 30 characters a-z and A-Z)</i></font>
+                            </td>
+                        </tr>
+                        
+                        <!-- Last Name -->
+                        <tr>
+                            <td><strong>Last Name</strong></td>
+                            <td>
+                                <input type="text" name="lastName" maxlength="30" pattern="[A-Za-z ]+" size="30">
+                                <br><font size="2"><i>(max 30 characters a-z and A-Z)</i></font>
+                            </td>
+                        </tr>
+                        
+                        <!-- Date of Birth -->
+                        <tr>
+                            <td><strong>Date of Birth</strong></td>
+                            <td><input type="date" name="dob"></td>
+                        </tr>
+                        
+                        <!-- Email -->
+                        <tr>
+                            <td><strong>Email ID</strong></td>
+                            <td><input type="email" name="email" size="30"></td>
+                        </tr>
+                        
+                        <!-- Mobile Number -->
+                        <tr>
+                            <td><strong>Mobile Number</strong></td>
+                            <td>
+                                <input type="tel" name="mobile" pattern="[0-9]{10}" maxlength="10" size="30">
+                                <br><font size="2"><i>(10 digit number)</i></font>
+                            </td>
+                        </tr>
+                        
+                        <!-- Gender -->
+                        <tr>
+                            <td><strong>Gender</strong></td>
+                            <td>
+                                <input type="radio" name="gender" value="male" id="male">
+                                <label for="male">Male</label>
+                                &nbsp;&nbsp;
+                                <input type="radio" name="gender" value="female" id="female">
+                                <label for="female">Female</label>
+                            </td>
+                        </tr>
+                        
+                        <!-- Address -->
+                        <tr>
+                            <td><strong>Address</strong></td>
+                            <td><textarea name="address" rows="3" cols="32"></textarea></td>
+                        </tr>
+                        
+                        <!-- City -->
+                        <tr>
+                            <td><strong>City</strong></td>
+                            <td>
+                                <input type="text" name="city" maxlength="30" pattern="[A-Za-z ]+" size="30">
+                                <br><font size="2"><i>(max 30 characters a-z and A-Z)</i></font>
+                            </td>
+                        </tr>
+                        
+                        <!-- Pin Code -->
+                        <tr>
+                            <td><strong>Pin Code</strong></td>
+                            <td>
+                                <input type="text" name="pincode" pattern="[0-9]{6}" maxlength="6" size="30">
+                                <br><font size="2"><i>(6 digit number)</i></font>
+                            </td>
+                        </tr>
+                        
+                        <!-- State -->
+                        <tr>
+                            <td><strong>State</strong></td>
+                            <td>
+                                <input type="text" name="state" maxlength="30" pattern="[A-Za-z ]+" size="30">
+                                <br><font size="2"><i>(max 30 characters a-z and A-Z)</i></font>
+                            </td>
+                        </tr>
+                        
+                        <!-- Country -->
+                        <tr>
+                            <td><strong>Country</strong></td>
+                            <td><input type="text" name="country" value="India" readonly size="30"></td>
+                        </tr>
+                    </table>
+                    
+                    <hr>
+                    
+                    <!-- Hobbies -->
+                    <table width="100%" cellpadding="8">
+                        <tr>
+                            <td width="30%"><strong>Hobbies</strong></td>
+                            <td width="70%">
+                                <input type="checkbox" name="drawing" id="drawing">
+                                <label for="drawing">Drawing</label>
+                                &nbsp;&nbsp;
+                                <input type="checkbox" name="singing" id="singing">
+                                <label for="singing">Singing</label>
+                                &nbsp;&nbsp;
+                                <input type="checkbox" name="dancing" id="dancing">
+                                <label for="dancing">Dancing</label>
+                                &nbsp;&nbsp;
+                                <input type="checkbox" name="sketching" id="sketching">
+                                <label for="sketching">Sketching</label>
+                                &nbsp;&nbsp;
+                                <input type="checkbox" name="others" id="others">
+                                <label for="others">Others</label>
+                            </td>
+                        </tr>
+                    </table>
+                    
+                    <hr>
+                    
+                    <!-- Educational Qualification -->
+                    <h3>Educational Qualification</h3>
+                    <table width="100%" border="1" cellpadding="8" cellspacing="0">
+                        <tr align="center">
+                            <th width="10%">SLNo.</th>
+                            <th width="20%">Examination</th>
+                            <th width="25%">Board</th>
+                            <th width="20%">Percentage</th>
+                            <th width="25%">Year of Passing</th>
+                        </tr>
+                        <tr align="center">
+                            <td>1</td>
+                            <td>Class X</td>
+                            <td><input type="text" name="board10" size="20"></td>
+                            <td><input type="text" name="percent10" size="15"></td>
+                            <td><input type="number" name="year10" min="1990" max="2025" size="10"></td>
+                        </tr>
+                        <tr align="center">
+                            <td>2</td>
+                            <td>Class XII</td>
+                            <td><input type="text" name="board12" size="20"></td>
+                            <td><input type="text" name="percent12" size="15"></td>
+                            <td><input type="number" name="year12" min="1990" max="2025" size="10"></td>
+                        </tr>
+                        <tr align="center">
+                            <td>3</td>
+                            <td>Graduation</td>
+                            <td><input type="text" name="boardGrad" size="20"></td>
+                            <td><input type="text" name="percentGrad" size="15"></td>
+                            <td><input type="number" name="yearGrad" min="1990" max="2025" size="10"></td>
+                        </tr>
+                        <tr align="center">
+                            <td>4</td>
+                            <td>Masters</td>
+                            <td><input type="text" name="boardMasters" size="20"></td>
+                            <td><input type="text" name="percentMasters" size="15"></td>
+                            <td><input type="number" name="yearMasters" min="1990" max="2025" size="10"></td>
+                        </tr>
+                    </table>
+                    
+                    <br>
+                    <hr>
+                    
+                    <!-- Courses Applied For -->
+                    <table width="100%" cellpadding="8">
+                        <tr>
+                            <td width="30%"><strong>Courses Applied For</strong></td>
+                            <td width="70%">
+                                <input type="radio" name="course" value="bca" id="bca">
+                                <label for="bca">BCA</label>
+                                &nbsp;&nbsp;
+                                <input type="radio" name="course" value="bcom" id="bcom">
+                                <label for="bcom">B.Com</label>
+                                &nbsp;&nbsp;
+                                <input type="radio" name="course" value="bsc" id="bsc">
+                                <label for="bsc">B.Sc</label>
+                                &nbsp;&nbsp;
+                                <input type="radio" name="course" value="ba" id="ba">
+                                <label for="ba">B.A</label>
+                            </td>
+                        </tr>
+                    </table>
+                    
+                    <hr>
+                    
+                    <!-- Buttons -->
+                    <center>
+                        <input type="submit" value="Submit">
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+                        <input type="reset" value="Reset">
+                    </center>
+                    
+                </form>
+                <!-- Form End -->
+            </td>
+        </tr>
+    </table>
+    </center>
+</body>
+</html>
